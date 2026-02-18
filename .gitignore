@@ -1,3 +1,6 @@
+data/
+pretrained/
+
 # Python
 __pycache__/
 *.py[cod]
