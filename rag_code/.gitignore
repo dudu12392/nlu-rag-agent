@@ -1,0 +1,132 @@
+data/
+data copy/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# 虚拟环境
+venv/
+env/
+ENV/
+.venv/
+.ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# 日志文件
+*.log
+log/
+*.log.*
+
+# 数据文件
+*.pkl
+*.pickle
+*.db
+*.sqlite
+*.sqlite3
+data/processed_docs/
+data/saved_index/
+data/saved_images/
+data/mongodb/data/
+data/mongodb/log/
+data/qa_pairs/
+data/rerank_data/
+data/summary_data/
+data/ut/
+
+# 模型文件（通常很大，不提交到git）
+models/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.onnx
+
+# 输出文件
+output/
+saves/
+saved_models/
+
+# 配置文件中的敏感信息
+.env
+.env.local
+*.key
+*.pem
+config.local.ini
+
+# 系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# 临时文件
+*.tmp
+*.temp
+*.bak
+*.backup
+*.swp
+*.swo
+
+# PDF文件（如果不想提交）
+# *.pdf
+
+# MongoDB数据
+mongodb-7.0.20/data/
+mongodb-7.0.20/log/
+
+# LLaMA-Factory输出
+LLaMA-Factory-main/output/
+LLaMA-Factory-main/saves/
+LLaMA-Factory-main/server.log
+
+# 其他
+*.zip
+*.tar.gz
+*.rar
+.cache/
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
